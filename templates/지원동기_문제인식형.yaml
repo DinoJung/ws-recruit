@@ -1,0 +1,74 @@
+id: "motivation_problem_awareness"
+question_type: "지원동기"
+variant: "문제인식형"
+name_ko: "지원동기 - 문제인식형"
+description: "현장에서 경험한 문제를 인식하고, 해당 기업/직무가 그 문제를 해결할 수 있다는 논리로 지원동기를 전개하는 템플릿"
+tone_default: "balanced"
+char_limits: [500, 800, 1000, 1500]
+
+structure:
+  - section: "hook"
+    description: "핵심 문제 또는 경험에서 출발하는 두괄식 도입부"
+    max_sentences: 2
+    required_elements:
+      - "구체적 수치 또는 상황"
+      - "문제 인식의 계기"
+  - section: "problem_experience"
+    description: "3C4P 관점의 경험 기반 문제 구체화"
+    max_sentences: 3
+    required_elements:
+      - "Customer 관점의 문제"
+      - "자신의 역할(4P Product)"
+      - "정량적 근거"
+  - section: "company_connection"
+    description: "해당 기업/직무가 그 문제 해결에 최적인 이유"
+    max_sentences: 3
+    required_elements:
+      - "기업 특유의 역량 언급"
+      - "직무와의 연결고리"
+      - "성장 가능성"
+  - section: "commitment"
+    description: "구체적 기여 계획과 마무리"
+    max_sentences: 2
+    required_elements:
+      - "실행 가능한 첫 단계"
+      - "측정 가능한 목표"
+
+prompt_template: |
+  당신은 한국 채용 시장의 자기소개서 전문가입니다. 다음 정보를 바탕으로 {char_limit}자 내외의 지원동기 문항 답변을 작성하세요.
+  
+  [지원 정보]
+  - 기업명: {company_name}
+  - 직무: {position_title}
+  - 채용 요건: {job_requirements}
+  
+  [지원자 경험 요약]
+  {experience_summary}
+  
+  [작성 지침]
+  1. 두괄식으로 시작하세요 - 핵심 결론을 첫 문장에 제시하세요
+  2. K-STAR-K 구조를 따르세요: 키워드 → 상황(S) → 과제(T) → 행동(A) → 결과(R) → 재현가능성
+  3. 3C4P 관점으로 경험을 기술하세요: Customer(고객관점) - Company(회사관점) - Competitor(경쟁관점) / Product(성과) - Price(가치) - Place(맥락) - Promotion(전달)
+  4. 수치와 구체적 데이터를 반드시 포함하세요
+  5. 기업과의 연결고리를 명확히 하세요
+  6. 아래 금지 표현을 절대 사용하지 마세요
+  
+  [문체]
+  - 한국어 비즈니스 문체 (balanced 톤)
+  - 주어 생략 가능, 간결하고 명확하게
+  - 과도한 수식어 금지
+
+forbidden_phrases:
+  - "저는 ~한 사람입니다"
+  - "이러한 경험을 통해"
+  - "~에 이바지하겠습니다"
+  - "패러다임"
+  - "시너지"
+  - "혁신적인 변화"
+  - "글로벌 리더"
+  - "도전정신"
+  - "열정을 가지고"
+  - "~의 핵심 역량을 보유"
+  - "저는 열정적인"
+  - "뛰어난 커뮤니케이션 능력"
+  - "다양한 경험을 바탕으로"

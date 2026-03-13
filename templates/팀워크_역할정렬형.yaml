@@ -1,0 +1,68 @@
+id: "teamwork_role_alignment"
+question_type: "팀워크"
+variant: "역할정렬형"
+name_ko: "팀워크 - 역할정렬형"
+description: "팀 내 자신의 역할을 명확히 정의하고, 팀 전체 성과에 기여한 방식을 4P로 기술하는 템플릿"
+tone_default: "balanced"
+char_limits: [500, 800, 1000, 1500]
+
+structure:
+  - section: "role_opening"
+    description: "팀 내 자신의 역할을 두괄식으로 제시"
+    max_sentences: 2
+    required_elements:
+      - "팀 규모/구성"
+      - "자신의 구체적 역할명"
+  - section: "team_challenge"
+    description: "팀이 직면한 도전과 자신의 역할 확장"
+    max_sentences: 2
+    required_elements:
+      - "Customer/Company 관점 팀의 과제"
+      - "자신이 주도한 부분"
+  - section: "collaborative_action"
+    description: "협업 과정에서의 구체적 기여"
+    max_sentences: 3
+    required_elements:
+      - "Product: 구체적 산출물"
+      - "Promotion: 팀원과의 소통 방식"
+      - "Price: 기여의 가치"
+  - section: "team_result"
+    description: "팀 전체 성과 + 개인 역량 재현가능성"
+    max_sentences: 2
+    required_elements:
+      - "팀 성과 수치"
+      - "개인 기여도 명시"
+
+prompt_template: |
+  당신은 한국 채용 시장의 자기소개서 전문가입니다. {char_limit}자 내외의 팀워크 경험 답변을 작성하세요.
+  
+  [지원 정보]
+  - 기업명: {company_name}
+  - 직무: {position_title}
+  - 채용 요건: {job_requirements}
+  
+  [지원자 경험 요약]
+  {experience_summary}
+  
+  [작성 지침]
+  1. 두괄식: 팀 내 역할과 성과를 첫 문장에
+  2. 팀 성과와 개인 기여 모두 수치화
+  3. "우리 팀"이 아닌 "내가 담당한 부분"을 명확히
+  4. 3C4P 구조 적용
+  5. 갈등/이견 처리 경험 포함 시 더 높은 평가
+  6. 금지 표현 절대 사용 금지
+
+forbidden_phrases:
+  - "저는 ~한 사람입니다"
+  - "이러한 경험을 통해"
+  - "~에 이바지하겠습니다"
+  - "패러다임"
+  - "시너지"
+  - "혁신적인 변화"
+  - "글로벌 리더"
+  - "도전정신"
+  - "열정을 가지고"
+  - "~의 핵심 역량을 보유"
+  - "저는 열정적인"
+  - "뛰어난 커뮤니케이션 능력"
+  - "다양한 경험을 바탕으로"

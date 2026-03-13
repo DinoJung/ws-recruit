@@ -1,0 +1,69 @@
+id: "motivation_company_fit"
+question_type: "지원동기"
+variant: "회사연결형"
+name_ko: "지원동기 - 회사연결형"
+description: "자신의 경험과 역량이 해당 기업의 사업 방향/가치와 구체적으로 일치함을 논증하는 템플릿"
+tone_default: "formal"
+char_limits: [500, 800, 1000, 1500]
+
+structure:
+  - section: "opening_connection"
+    description: "기업의 핵심 가치와 자신의 경험을 직접 연결하는 도입"
+    max_sentences: 2
+    required_elements:
+      - "기업 특유의 사업/가치 언급"
+      - "자신의 경험과의 접점"
+  - section: "experience_evidence"
+    description: "4P 기반 구체적 경험 기술"
+    max_sentences: 3
+    required_elements:
+      - "Product: 수행한 역할과 결과물"
+      - "Price: 창출한 가치 수치화"
+      - "Promotion: 타인에게 전달/설득한 방식"
+  - section: "company_analysis"
+    description: "3C 관점 기업 이해도 표현"
+    max_sentences: 2
+    required_elements:
+      - "Company 관점 차별 포인트"
+      - "Competitor 대비 입사 선택 근거"
+  - section: "future_contribution"
+    description: "입사 후 구체적 기여 계획"
+    max_sentences: 2
+    required_elements:
+      - "1년 내 실행 가능한 목표"
+      - "수치 기반 성과 계획"
+
+prompt_template: |
+  당신은 한국 채용 시장의 자기소개서 전문가입니다. 다음 정보를 바탕으로 {char_limit}자 내외의 지원동기 문항 답변을 작성하세요.
+  
+  [지원 정보]
+  - 기업명: {company_name}
+  - 직무: {position_title}
+  - 채용 요건: {job_requirements}
+  
+  [지원자 경험 요약]
+  {experience_summary}
+  
+  [작성 지침]
+  1. 두괄식 시작 - 기업과의 연결고리를 첫 문장에 제시
+  2. K-STAR-K 구조 준수
+  3. 3C 분석 (Company/Customer/Competitor) 관점을 자연스럽게 녹여내기
+  4. 4P 경험 구조화 (Product/Price/Place/Promotion)
+  5. 수치 포함 필수
+  6. 기업 고유의 특성 (사업 방향, 기술, 문화) 최소 1회 언급
+  7. 금지 표현 절대 사용 금지
+
+forbidden_phrases:
+  - "저는 ~한 사람입니다"
+  - "이러한 경험을 통해"
+  - "~에 이바지하겠습니다"
+  - "패러다임"
+  - "시너지"
+  - "혁신적인 변화"
+  - "글로벌 리더"
+  - "도전정신"
+  - "열정을 가지고"
+  - "~의 핵심 역량을 보유"
+  - "저는 열정적인"
+  - "뛰어난 커뮤니케이션 능력"
+  - "다양한 경험을 바탕으로"

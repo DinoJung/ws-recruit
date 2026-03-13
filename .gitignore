@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+dist/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Node
+node_modules/
+.next/
+out/
+.turbo/
+playwright-report/
+test-results/
+*.tsbuildinfo
+
+# Docker
+.docker/
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# DB
+*.sql
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Sisyphus state
+.sisyphus/
